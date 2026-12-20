@@ -156,6 +156,12 @@
     <Compile Include="global\ClsGlobal.cs" />
     <Compile Include="global\format.cs" />
     <Compile Include="global\validation.cs" />
+    <Compile Include="invoices\FrmAddInvoice.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="invoices\FrmAddInvoice.Designer.cs">
+      <DependentUpon>FrmAddInvoice.cs</DependentUpon>
+    </Compile>
     <Compile Include="invoices\FrmListInvoces.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -304,6 +310,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FrmDashboard.resx">
       <DependentUpon>FrmDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="invoices\FrmAddInvoice.resx">
+      <DependentUpon>FrmAddInvoice.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="invoices\FrmListInvoces.resx">
       <DependentUpon>FrmListInvoces.cs</DependentUpon>
@@ -574,6 +583,12 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\istockphoto-2167936216-1024x10241.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\istockphoto-1207582875-1024x1024.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\istockphoto-2167936216-1024x10242.jpg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

@@ -158,5 +158,11 @@ namespace Dental_Clinic_Project.invoices
             else
                 e.Handled = false;
         }
+
+        private void btnAddvisit_Click(object sender, EventArgs e)
+        {
+            FrmAddInvoice frm = new FrmAddInvoice();
+            frm.ShowDialog();
+        }
     }
 }

@@ -20,7 +20,7 @@ namespace DentalClinic_BussinessLayer
         public string status {  get; set; }
         public enum enmode { AddNew=0,Update=1}
         enmode Mode = enmode.AddNew;
-        private ClsInvoicesBuss()
+        public ClsInvoicesBuss()
         {
             this.invoiceID = -1;
             this.patientID = -1;

@@ -41,6 +41,7 @@
             this.dungeonLabel1 = new ReaLTaiizor.Controls.DungeonLabel();
             this.txtFilter = new Guna.UI2.WinForms.Guna2TextBox();
             this.cmbfilter = new Guna.UI2.WinForms.Guna2ComboBox();
+            this.btnAddvisit = new ReaLTaiizor.Controls.AloneButton();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvinvoiceslist)).BeginInit();
             this.SuspendLayout();
@@ -243,12 +244,26 @@
             this.cmbfilter.TabIndex = 66;
             this.cmbfilter.SelectedIndexChanged += new System.EventHandler(this.cmbfilter_SelectedIndexChanged);
             // 
+            // btnAddvisit
+            // 
+            this.btnAddvisit.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.btnAddvisit.EnabledCalc = true;
+            this.btnAddvisit.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.btnAddvisit.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(124)))), ((int)(((byte)(133)))), ((int)(((byte)(142)))));
+            this.btnAddvisit.Location = new System.Drawing.Point(766, 135);
+            this.btnAddvisit.Name = "btnAddvisit";
+            this.btnAddvisit.Size = new System.Drawing.Size(80, 40);
+            this.btnAddvisit.TabIndex = 71;
+            this.btnAddvisit.Text = "Add Invoice";
+            this.btnAddvisit.Click += new ReaLTaiizor.Controls.AloneButton.ClickEventHandler(this.btnAddvisit_Click);
+            // 
             // FrmListInvoces
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ButtonHighlight;
             this.ClientSize = new System.Drawing.Size(858, 637);
+            this.Controls.Add(this.btnAddvisit);
             this.Controls.Add(this.dtpInvoice);
             this.Controls.Add(this.cmbdateFilter);
             this.Controls.Add(this.dungeonLabel1);
@@ -280,5 +295,6 @@
         private ReaLTaiizor.Controls.DungeonLabel dungeonLabel1;
         private Guna.UI2.WinForms.Guna2TextBox txtFilter;
         private Guna.UI2.WinForms.Guna2ComboBox cmbfilter;
+        private ReaLTaiizor.Controls.AloneButton btnAddvisit;
     }
 }
